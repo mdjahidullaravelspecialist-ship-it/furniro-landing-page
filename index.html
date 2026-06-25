@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Furniro</title>
+
+    <link rel="shortcut icon" href="./asset/image/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="./asset/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./asset/css/responsive.css">
+    <link rel="stylesheet" href="./asset/css/style.css">
+
+
+</head>
+
+<body>
+    <!---navbar start-->
+    <header class="navitems d-none  d-lg-block">
+        <nav>
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-2">
+                        <div class="logo">
+                            <a href="#"><img src="./asset/image/logo (2).png" alt="" srcset=""></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-7">
+                        <div class="menu">
+                            <ul>
+                                <li>
+                                    <a class=" menu nav-link active" aria-current="page" href="#">Home</a>
+                                </li>
+                                <li>
+                                    <a class="menu nav-link " aria-current="page" href="#">Shop </a>
+                                </li>
+                                <li>
+                                    <a class="menu nav-link " aria-current="page" href="#">about </a>
+                                </li>
+                                <li>
+                                    <a class="menu nav-link a" aria-current="page" href="#">contack</a>
+                                </li>
+
+
+
+                            </ul>
+
+
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="navicon">
+                            <ul>
+                                <li>
+                                    <a href="#">
+                                        <iconify-icon icon="lucide:user-round"></iconify-icon>
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="#">
+                                        <iconify-icon icon="lucide:search"></iconify-icon>
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="#">
+                                        <iconify-icon icon="lucide:heart"></iconify-icon>
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="#">
+                                        <iconify-icon icon="lucide:store"></iconify-icon>
+                                    </a>
+                                </li>
+                            </ul>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!--navbar ends-->
+    <!-------Mobile Header part start---------------->
+    <div class="mobileheader d-lg-none">
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <!-- Menu Button -->
+                <div class="col-3">
+
+                    <button class="mobilemenu" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#offcanvasExample">
+
+                        <iconify-icon icon="ri:menu-3-line"></iconify-icon>
+
+                    </button>
+
+                </div>
+
+                <!-- Logo -->
+                <div class="col-6 text-center">
+
+                    <a href="#">
+                        <img src="./asset/image/logo (2).png" width="100px" class="img-fluid" alt="Logo">
+                    </a>
+
+                </div>
+
+
+
+            </div>
+
+        </div>
+
+        <!-- OFFCANVAS -->
+        <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasExample">
+
+            <div class="offcanvas-header">
+
+                <img src="./asset/image/logo (2).png" width="90px" alt="Logo">
+
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas">
+                </button>
+
+            </div>
+
+            <div class="offcanvas-body">
+
+                <ul class="nav-menu">
+
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-------Mobile Header part ends---------------->
+
+    <!-- Hero section -->
+    <section id="hero-section">
+        <div class="container">
+            <div class="card heroCard">
+                <span>New Arrival</span>
+                <h2>Discover Our New Collection</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper
+                    mattis.</p>
+
+                <a class="btnPrimary" href="#">Buy Now</a>
+            </div>
+        </div>
+    </section>
+    <!-- Hero section- ends-------- -->
+    <!-- room-card-section start-------- -->
+
+    <section class="room">
+        <div class="container">
+            <div class="title text-center">
+                <h2>Browse The Range</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+            <div class="row">
+                <div class="row justify-content-center">
+                    <div class="col-lg-4">
+                        <div class="items">
+                            <a href="#"><img src="./asset/image/Dining.png" alt="Dining"></a>
+                            <p>Dining</p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4">
+                        <div class="items">
+                            <a href="#"><img src="./asset/image/living .png" alt="Living"></a>
+                            <p>Living</p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4">
+                        <div class="items">
+                            <a href="#"><img src="./asset/image/Bed.png" alt="Bedroom"></a>
+                            <p>Bedroom</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="products">
+        <div class="container">
+            <div class="title text-center my-3 mb-1 ">
+                <h2>Our Products</h2>
+            </div>
+            <div class="row">
+
+                <div class="row g-4">
+
+                    <!-- Product 1 -->
+                    <div class="col-lg-3">
+                        <div class="product-card">
+                            <div class="badge discount">-30%</div>
+                            <img src="./asset/image/Images.png" class="img-fluid" alt="">
+                            <div class="overlay">
+                                <a href="#" class="cart-btn">Add to cart</a>
+                                <div class="over d-flex d-grid gap-3 mt-3">
+                                   <a class="text-white"  href="#">share</a>
+                                <a class="text-white"  href="#">compare</a>
+                                <a class="text-white"  href="#">like</a>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h4>Syltherine</h4>
+                                <p>Stylish cafe chair</p>
+                                <span>Rp 2.500.000</span>
+                                <del class="ms-3">Rp 3.500.000</del>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="col-lg-3">
+                        <div class="product-card">
+                            <img src="./asset/image/Images (2).png" class="img-fluid" alt="">
+                            <div class="overlay">
+                                <a href="#" class="cart-btn">Add to cart</a>
+                                <div class="over d-flex d-grid gap-3 mt-3">
+                                   <a class="text-white"  href="#">share</a>
+                                <a class="text-white"  href="#">compare</a>
+                                <a class="text-white"  href="#">like</a>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h4>Leviosa</h4>
+                                <p>Stylish cafe chair</p>
+                                <span>Rp 2.500.000</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="col-lg-3">
+                        <div class="product-card">
+                            <div class="badge discount">-50%</div>
+                            <img src="./asset/image/Images (1).png" class="img-fluid" alt="">
+                            <div class="overlay">
+                                <a href="#" class="cart-btn">Add to cart</a>
+                                <div class="over d-flex d-grid gap-3 mt-3">
+                                   <a class="text-white"  href="#">share</a>
+                                <a class="text-white"  href="#">compare</a>
+                                <a class="text-white"  href="#">like</a>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h4>Lolito</h4>
+                                <p>Luxury big sofa</p>
+                                <span>Rp 7.000.000</span>
+                                <del class="ms-3">Rp 14.000.000</del>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="col-lg-3">
+                        <div class="product-card">
+                            <div class="badge new">New</div>
+                            <img src="./asset/image/Images (3).png" class="img-fluid" alt="">
+                            <div class="overlay">
+                                <a href="#" class="cart-btn">Add to cart</a>
+                                <div class="over d-flex d-grid gap-3 mt-3">
+                                   <a class="text-white"  href="#">share</a>
+                                <a class="text-white"  href="#">compare</a>
+                                <a class="text-white"  href="#">like</a>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h4>Respira</h4>
+                                <p>Outdoor bar table</p>
+                                <span>Rp 500.000</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 5 -->
+                    <div class="col-lg-3">
+                        <div class="product-card">
+                            <img src="./asset/image/Images (4).png" class="img-fluid" alt="">
+                            <div class="overlay">
+                                <a href="#" class="cart-btn">Add to cart</a>
+                                <div class="over d-flex d-grid gap-3 mt-3">
+                                   <a class="text-white"  href="#">share</a>
+                                <a class="text-white"  href="#">compare</a>
+                                <a class="text-white"  href="#">like</a>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h4>Grifo</h4>
+                                <p>Night lamp</p>
+                                <span>Rp 1.500.000</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 6 -->
+                    <div class="col-lg-3">
+                        <div class="product-card">
+                            <div class="badge new">New</div>
+                            <img src="./asset/image/Images (5).png" class="img-fluid" alt="">
+                            <div class="overlay">
+                                <a href="#" class="cart-btn">Add to cart</a>
+                                <div class="over d-flex d-grid gap-3 mt-3">
+                                   <a class="text-white"  href="#">share</a>
+                                <a class="text-white"  href="#">compare</a>
+                                <a class="text-white"  href="#">like</a>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h4>Muggo</h4>
+                                <p>Small mug</p>
+                                <span>Rp 150.000</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 7 -->
+                    <div class="col-lg-3">
+                        <div class="product-card">
+                            <div class="badge discount">-50%</div>
+                            <img src="./asset/image/Images (6).png" class="img-fluid" alt="">
+                            <div class="overlay">
+                                <a href="#" class="cart-btn">Add to cart</a>
+                                <div class="over d-flex d-grid gap-3 mt-3">
+                                   <a class="text-white"  href="#">share</a>
+                                <a class="text-white"  href="#">compare</a>
+                                <a class="text-white"  href="#">Like</a>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h4>Pingky</h4>
+                                <p>Cute bed set</p>
+                                <span>Rp 7.000.000</span>
+                                <del class="ms-3">Rp 14.000.000</del>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 8 -->
+                    <div class="col-lg-3">
+                        <div class="product-card">
+                            <div class="badge new">New</div>
+                            <img src="./asset/image/image 8.png" class="img-fluid" alt="">
+                            <div class="overlay">
+                                <a href="#" class="cart-btn">Add to cart</a>
+                                <div class="over d-flex d-grid gap-3 mt-3">
+                                   <a class="text-white"  href="#">share</a>
+                                <a class="text-white"  href="#">compare</a>
+                                <a class="text-white"  href="#">like</a>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h4>Potty</h4>
+                                <p>Minimalist flower pot</p>
+                                <span>Rp 500.000</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+
+            </div>
+        </div>
+        <div class="title text-center">
+            <a href="#">Show more</a>
+        </div>
+    </section>
+    <!-- room-card-section start-------- -->
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <script src="./asset/js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="./asset/js/app.js"></script>
+
+
+
+</body>
+
+</html>

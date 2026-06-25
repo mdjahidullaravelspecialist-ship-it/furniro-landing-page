@@ -1,0 +1,293 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+    --primary: #b88e2f;
+    --font-family: "Poppins", sans-serif;
+    --second-family: "Montserrat", sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ol,
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+ol,
+ul,
+a,
+span,
+address {
+    margin: 0;
+    padding: 0;
+}
+
+/*------------nav--sectio---start-----------*/
+
+.navitems {
+    margin-top: 30px;
+}
+
+.navitems .menu ul {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 15px 0px 0px 40px;
+}
+.navitems .menu ul li a{
+font-family: var(--font-family);
+font-weight: 500;
+font-size: 16px;
+color: #969696;
+transition: 0.5s;
+}
+.navitems .menu ul li a:hover{
+   size: 20px;
+   color: #000;
+   transform: translateY(-2px);
+}
+
+.navitems .navicon ul {
+    display: flex;
+    font-size: 24px;
+    gap: 35px;
+    margin-top: 15px;
+    justify-self: end;
+}
+
+.navitems .navicon ul li a {
+    color: #000;
+    transition: 0.6s;
+}
+
+/*------------nav--sectio---start-----------*/
+/*------------hero part start-----------*/
+/* ===== BASE STYLES (Desktop - unchanged) ===== */
+#hero-section {
+    background-image: url(../image/Banner.png);
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    margin-top: 20px;
+}
+
+#hero-section .heroCard {
+    width: 450px;
+    padding: 20px;
+    background: #FFF3E3;
+    position: absolute;
+    bottom: 15%;
+    right: 10%;
+    border-radius: 12px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+    transition: all 0.4s ease;
+}
+
+#hero-section .heroCard:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.18);
+}
+
+.heroCard span {
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: #333;
+}
+
+.heroCard h2 {
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #B88E2F;
+    margin: 10px 0 20px;
+}
+
+.heroCard p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #333;
+}
+
+.btnPrimary {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: var(--primary);
+    font-weight: 700;
+    font-size: 16px;
+    text-transform: uppercase;
+    color: #fff;
+    transition: 0.4s;
+}
+
+.btnPrimary:hover {
+    transform: translateY(-2px);
+    color: #000;
+}
+
+/*------------hero part ends-----------*/
+/*------------room--section part start--------------*/
+.room .title h2{
+font-family: var(--font-family);
+font-weight: 700;
+font-size: 32px;
+color: #333;
+margin-top: 62px;
+
+}
+.room .title p{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 20px;
+text-align: center;
+color: #666;
+margin: 2px 0px 56px 0px;
+}
+.room .items{
+    text-align: center;
+    transition: .4s;
+    cursor: pointer;
+}
+
+.room .items a{
+    display: block;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.room .items a img{
+    width: 100%;
+    display: block;
+    transition: .5s ease;
+}
+
+.room .items p{
+    margin-top: 20px;
+    font-size: 22px;
+    font-weight: 600;
+    color: #333;
+    transition: .4s;
+}
+
+/* Hover Effect */
+.room .items:hover{
+    transform: translateY(-10px);
+}
+
+.room .items:hover a img{
+    transform: scale(1.08);
+}
+
+.room .items:hover p{
+    color: #B88E2F;
+}
+.room .items{
+    padding: 15px;
+    border-radius: 15px;
+    transition: .4s;
+}
+
+/*------------room--section part ends--------------*/
+
+
+.product-card{
+    position: relative;
+    overflow: hidden;
+}
+
+.badge{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-size: 14px;
+    z-index: 10;
+}
+
+.discount{
+    background: #E97171;
+}
+
+.new{
+    background: #2EC1AC;
+}
+
+.overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(58,58,58,.72);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: .4s;
+}
+
+.product-card:hover .overlay{
+    opacity: 1;
+    visibility: visible;
+}
+
+.cart-btn{
+    background: #fff;
+    color: #B88E2F;
+    padding: 12px 40px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.actions{
+    margin-top: 20px;
+}
+
+.actions a{
+    color: #fff;
+    text-decoration: none;
+    margin: 0 10px;
+}
+.products .title{
+   display: flex;
+   justify-content: center;
+}
+.products .title a{
+
+ border: 1px solid var(--primary);
+padding: 10px 40px;
+font-family: var(--font-family);
+font-weight: 600;
+font-size: 16px;
+line-height: 150%;
+color: var(--primary);
+margin-top: 30px;
+transition: 0.4s;
+
+}
+.products .title a:hover{
+    transform: translateY(-10px);
+}

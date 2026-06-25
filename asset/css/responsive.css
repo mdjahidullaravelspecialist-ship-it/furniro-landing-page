@@ -1,0 +1,125 @@
+/*========================
+        ROOT
+========================*/
+
+@media  (max-width: 991px){
+
+/* =========================
+   Mobile Header
+========================= */
+
+.mobileheader{
+    padding: 18px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+/* =========================
+   Menu Button
+========================= */
+
+.mobilemenu{
+    width: 25px;
+    height: 25px;
+
+    border: none;
+    background: transparent;
+
+    border-radius: 10px;
+
+    color: var(--foundation--black-dark);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.mobilemenu:hover{
+    transform: translateY(-2px);
+}
+}
+
+/* ===== TABLET (max 991px) ===== */
+@media (max-width: 991px) {
+    #hero-section {
+        height: 80vh;
+        min-height: 500px;
+    }
+    #hero-section .heroCard {
+        width: 300px;
+        right: 4%;
+        bottom: 10%;
+        padding: 16px;
+    }
+    .heroCard h2 {
+        font-size: 30px;
+        margin: 8px 0 12px;
+    }
+    .heroCard p {
+        font-size: 14px;
+    }
+    .btnPrimary {
+        padding: 14px;
+        font-size: 14px;
+    }
+}
+
+/* ===== MOBILE (max 767px) ===== */
+@media (max-width: 767px) {
+    #hero-section {
+        height: auto;
+        min-height: 100vh;
+        background-position: center top;
+        display: flex;
+        align-items: flex-end;       /* card নিচে থাকবে */
+        padding-bottom: 30px;
+    }
+    #hero-section .heroCard {
+        position: static;            /* absolute সরিয়ে দিলাম */
+        width: calc(100% - 32px);   /* পুরো width, দুই পাশে 16px gap */
+        margin: 0 16px;
+        padding: 20px;
+    }
+    .heroCard h2 {
+        font-size: 26px;
+        margin: 8px 0 12px;
+    }
+    .heroCard p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+    .btnPrimary {
+        padding: 14px;
+        font-size: 14px;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+}
+
+/* ===== SMALL MOBILE (max 480px) ===== */
+@media (max-width: 480px) {
+    #hero-section {
+        padding-bottom: 20px;
+    }
+    #hero-section .heroCard {
+        width: calc(100% - 24px);
+        margin: 0 12px;
+        padding: 16px;
+    }
+    .heroCard span {
+        font-size: 12px;
+    }
+    .heroCard h2 {
+        font-size: 22px;
+    }
+    .heroCard p {
+        font-size: 13px;
+    }
+}
+/* =========================
+   Menu Button
+========================= */
+
